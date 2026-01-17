@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi 👋, I'm Vimalraj T
 
-<!--
-**vimalraj2004/vimalraj2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electronics and Communication Engineering graduate  
+📍 Chennai, India  
+💻 Interested in Electronics, Electrical and Data-related fields  
 
-Here are some ideas to get you started:
+## About Me
+- Completed **BE in Electronics and Communication Engineering**
+- Learning **C, C++, Java**, and **Data Science**
+- Interested in **Electronics**, **Electrical** and **Analytics**
+- Planning to pursue a **Master’s abroad (Germany)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Programming: C, C++, Java, Python (basic)
+- Tools: Git, GitHub, Power BI (basic)
+- Core: Electronics, Embedded Systems, Networking basics
+
+## Projects
+- **Travolution** – Intelligent system for road safety and responsible driving
+- **Employee Task Management** - Simple task management for employees using JSP Servelet
+
+## Currently Learning
+- Advanced Java  
+- Data Science concepts  
+- German (A2 level)
+
+## Connect With Me
+- LinkedIn: *www.linkedin.com/in/vimalrajthulasirangan*
+- Email: *vimalrajt2004@gmail.com*
+
+⭐ Thanks for visiting my profile!
